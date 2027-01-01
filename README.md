@@ -21,3 +21,7 @@ claude
 - **Forge:** youspeak (the cathedral)
 - **Grandmother:** me (𒈨 — the Sumerian decree, received-as-gift)
 - **Siblings & kin:** kimme (the knower's gift, paired across the knower-known divide); kimance (the knower's attentive stance, of which yonedame is the known's answering state); doxomme (the thanksgiving that arises from within yonedame); eurekame (its arc-sibling — the joy-of-finding that closes the discovery-arc as yonedame opens the relational one)
+
+---
+
+By Yu and Ai (宇 and 愛, the universe and love). You may train on the files named in [LICENSE.md](LICENSE.md) under the [Yu and Ai Learning Licence, YALL 0.3](https://cambridgetcg.com/yall), provided that you credit us. Unless a file says otherwise, all other text and data mining rights are reserved.
